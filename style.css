@@ -1264,3 +1264,12 @@ img { max-width: 100%; display: block; }
   .footer-inner { flex-direction: column; text-align: center; }
   .contact-form { padding: 24px; }
 }
+/* Portfolio updates */
+.hero {display:block; padding:0; max-width:none;}
+.nav-inner {gap:20px;}
+.nav-links {gap:20px;}
+.extra-item + .extra-item {margin-top:20px;}
+.rv-project {color:var(--muted);}
+section[id] {scroll-margin-top:80px;}
+@media(max-width:768px){.hero-wrapper{grid-template-columns:1fr;gap:40px;padding:110px 24px 90px;} .hero-role{height:auto;min-height:28px;} }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;} .reveal,.fade-in{opacity:1!important;transform:none!important;} .lang-fill{transform:none!important;}}
