@@ -1276,34 +1276,46 @@ section[id] {scroll-margin-top:80px;}
 
 /* ---------- HERO SOCIAL LINKS ---------- */
 
-.hero-socials {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-bottom: 32px;
+/* ---------- HERO SOCIAL BUTTONS ---------- */
+
+.hero .hero-actions {
+  margin-bottom: 20px;
 }
 
-.hero-socials a {
+.hero .hero-socials {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 0;
+  margin-bottom: 36px;
+}
+
+.hero .hero-socials a {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 20px;
-  border: 1px solid var(--border);
+  justify-content: center;
+  gap: 10px;
+  min-width: 140px;
+  padding: 12px 24px;
+  background: #161616;
+  border: 1px solid #333333;
   border-radius: 8px;
-  color: var(--muted);
+  color: #f0f0f0;
   font-size: 14px;
-  font-weight: 500;
-  transition: all var(--transition);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
 }
 
-.hero-socials a:hover,
-.hero-socials a:focus-visible {
-  color: var(--red);
-  border-color: var(--red);
-  background: var(--red-dim);
+.hero .hero-socials a:hover {
+  background: rgba(230, 48, 48, 0.1);
+  border-color: #e63030;
+  color: #e63030;
   transform: translateY(-3px);
 }
 
-.hero-actions {
-  margin-bottom: 20px;
+.hero .hero-socials a:focus-visible {
+  outline: 2px solid #e63030;
+  outline-offset: 4px;
 }
