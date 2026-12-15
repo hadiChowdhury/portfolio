@@ -1273,3 +1273,37 @@ img { max-width: 100%; display: block; }
 section[id] {scroll-margin-top:80px;}
 @media(max-width:768px){.hero-wrapper{grid-template-columns:1fr;gap:40px;padding:110px 24px 90px;} .hero-role{height:auto;min-height:28px;} }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;} .reveal,.fade-in{opacity:1!important;transform:none!important;} .lang-fill{transform:none!important;}}
+
+/* ---------- HERO SOCIAL LINKS ---------- */
+
+.hero-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.hero-socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+  transition: all var(--transition);
+}
+
+.hero-socials a:hover,
+.hero-socials a:focus-visible {
+  color: var(--red);
+  border-color: var(--red);
+  background: var(--red-dim);
+  transform: translateY(-3px);
+}
+
+.hero-actions {
+  margin-bottom: 20px;
+}
